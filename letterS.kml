@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+
+<Document>
+
+<name>Letter S Polygon</name>
+
+<Style id="Sstyle">
+    <LineStyle>
+        <color>ff0000ff</color>
+        <width>3</width>
+    </LineStyle>
+    <PolyStyle>
+        <color>7f00ff00</color>
+    </PolyStyle>
+</Style>
+
+<Placemark>
+<name>S Shape</name>
+<styleUrl>#Sstyle</styleUrl>
+
+<Polygon>
+<tessellate>1</tessellate>
+
+<outerBoundaryIs>
+<LinearRing>
+
+<coordinates>
+
+-81.2520,42.9860
+-81.2478,42.9860
+-81.2478,42.9848
+-81.2508,42.9848
+-81.2508,42.9842
+-81.2478,42.9842
+-81.2478,42.9828
+-81.2520,42.9828
+-81.2520,42.9836
+-81.2490,42.9836
+-81.2490,42.9842
+-81.2520,42.9842
+-81.2520,42.9860
+
+</coordinates>
+
+</LinearRing>
+</outerBoundaryIs>
+
+</Polygon>
+
+</Placemark>
+
+</Document>
+</kml>
